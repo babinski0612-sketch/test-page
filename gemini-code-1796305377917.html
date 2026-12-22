@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>医療ドラマ『グッド・ドクター』で学ぶ実践医療英語・腫瘍学表現（B1〜B2レベル）</title>
+  <style>
+    :root {
+      --primary: #1a365d;
+      --secondary: #2b6cb0;
+      --accent: #3182ce;
+      --bg-light: #f7fafc;
+      --border: #cbd5e0;
+      --text-main: #1a202c;
+      --text-muted: #4a5568;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      line-height: 1.65;
+      color: var(--text-main);
+      background-color: #edf2f7;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .print-bar {
+      max-width: 960px;
+      margin: 0 auto 20px auto;
+      background: #ffffff;
+      padding: 12px 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-left: 5px solid var(--secondary);
+    }
+
+    .print-bar span {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .print-btn {
+      background-color: var(--secondary);
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .print-btn:hover {
+      background-color: var(--primary);
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px 45px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    header.doc-header {
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      page-break-inside: avoid;
+    }
+
+    .header-info {
+      flex: 1;
+    }
+
+    h1.doc-title {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin: 0 0 14px 0;
+      line-height: 1.35;
+      page-break-after: avoid;
+    }
+
+    .meta-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.93rem;
+    }
+
+    .meta-list li {
+      margin-bottom: 6px;
+    }
+
+    .meta-list a {
+      color: var(--secondary);
+      word-break: break-all;
+    }
+
+    .qr-box {
+      text-align: center;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      padding: 8px;
+      border-radius: 6px;
+      background: #fff;
+    }
+
+    .qr-box img {
+      display: block;
+      width: 120px;
+      height: 120px;
+    }
+
+    .qr-box span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    h2.section-title {
+      font-size: 1.3rem;
+      color: var(--primary);
+      border-left: 5px solid var(--secondary);
+      background-color: var(--bg-light);
+      padding: 8px 14px;
+      margin: 34px 0 18px 0;
+      page-break-after: avoid;
+    }
+
+    .phrase-card {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      background-color: #ffffff;
+      page-break-inside: avoid;
+    }
+
+    .phrase-header {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: 8px;
+      border-bottom: 1px dashed #e2e8f0;
+      padding-bottom: 4px;
+    }
+
+    .phrase-row {
+      margin-bottom: 6px;
+      font-size: 0.94rem;
+    }
+
+    .phrase-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: bold;
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .badge-orig {
+      background-color: #ebf8ff;
+      color: #2b6cb0;
+      border: 1px solid #bee3f8;
+    }
+
+    .badge-gen {
+      background-color: #f0fff4;
+      color: #276749;
+      border: 1px solid #c6f6d5;
+    }
+
+    .jp-trans {
+      display: block;
+      color: var(--text-muted);
+      font-size: 0.89rem;
+      margin-top: 2px;
+      padding-left: 10px;
+    }
+
+    table.vocab-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+      font-size: 0.92rem;
+    }
+
+    table.vocab-table th,
+    table.vocab-table td {
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    table.vocab-table th {
+      background-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    table.vocab-table tr {
+      page-break-inside: avoid;
+    }
+
+    table.vocab-table tr:nth-child(even) {
+      background-color: var(--bg-light);
+    }
+
+    .script-box {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 20px 24px;
+      font-size: 0.95rem;
+      line-height: 1.75;
+    }
+
+    .script-scene {
+      font-weight: bold;
+      color: var(--primary);
+      margin-top: 16px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2px;
+      page-break-after: avoid;
+    }
+
+    .script-scene:first-child {
+      margin-top: 0;
+    }
+
+    .script-line {
+      margin: 0 0 8px 0;
+      page-break-inside: avoid;
+    }
+
+    .quiz-card {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      background-color: #ffffff;
+      page-break-inside: avoid;
+    }
+
+    .quiz-question {
+      font-weight: 600;
+      margin: 0 0 8px 0;
+      font-size: 0.96rem;
+    }
+
+    .quiz-options {
+      list-style-type: none;
+      padding-left: 8px;
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 16px;
+      font-size: 0.92rem;
+    }
+
+    .answer-section {
+      background-color: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 18px 22px;
+      margin-top: 24px;
+    }
+
+    .answer-section h3 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.1rem;
+      page-break-after: avoid;
+    }
+
+    .answer-item {
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      page-break-inside: avoid;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 10.5pt;
+      }
+
+      .print-bar {
+        display: none !important;
+      }
+
+      .container {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+      }
+
+      h2.section-title {
+        margin-top: 22px;
+        margin-bottom: 12px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      table.vocab-table th {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .badge {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <span>B1〜B2レベル 英語学習ワークシート（A4印刷・PDF保存最適化済み）</span>
+    <button class="print-btn" onclick="window.print()">PDFとして保存 / 印刷</button>
+  </div>
+
+  <div class="container">
+    <header class="doc-header">
+      <div class="header-info">
+        <h1 class="doc-title">医療ドラマ『グッド・ドクター』で学ぶ実践医療英語・腫瘍学表現</h1>
+        <ul class="meta-list">
+          <li><strong>日付:</strong> 2026年12月3日</li>
+          <li><strong>動画タイトル:</strong> Learn Medical English with The Good Doctor | Hospital English Vocabulary | OET Listening Practice</li>
+          <li><strong>動画リンク:</strong> <a href="https://www.youtube.com/watch?v=e_UYhqrL8ic&t=276s" target="_blank" rel="noopener">https://www.youtube.com/watch?v=e_UYhqrL8ic&t=276s</a></li>
+        </ul>
+      </div>
+      <div class="qr-box">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3De_UYhqrL8ic%26t%3D276s" alt="YouTube動画 QRコード">
+        <span>動画QRコード</span>
+      </div>
+    </header>
+
+    <!-- 1. 用例集 -->
+    <h2 class="section-title">1. 用例集（重要フレーズ・医療＆応用表現 30選）</h2>
+
+    <div class="phrase-card">
+      <div class="phrase-header">1. look for kidney stones（腎臓結石を調べる・探す）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>They did your scan right? They were looking for kidney stones.<span class="jp-trans">スキャン検査を受けましたよね？ 医師たちは腎臓結石がないか調べていたのです。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>During annual health checkups in Japan, abdominal ultrasounds are frequently used to look for kidney stones or gallstones.<span class="jp-trans">日本の定期健康診断では、腎臓結石や胆石の有無を調べるために腹部超音波検査がよく用いられます。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">2. The good news is (that) ...（良い知らせは〜ということです）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>The good news is it's isolated and in a very operable location.<span class="jp-trans">良い知らせは、病変が孤立しており、非常に手術しやすい場所にあるということです。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Although Japan faces a rapidly aging society, the good news is that healthy life expectancy continues to rise.<span class="jp-trans">日本は急速な高齢化社会に直面していますが、良い知らせは健康寿命が延び続けていることです。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">3. in an operable location（手術可能な部位に）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Unfortunately, we found some cancer on your left kidney, but it's in a very operable location.<span class="jp-trans">残念ながら左の腎臓にがんが見つかりましたが、非常に手術しやすい位置にあります。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Because the tumor was detected in an operable location, the patient was discharged within a week under Japan's universal health insurance system.<span class="jp-trans">腫瘍が手術可能な部位で発見されたため、患者は日本の国民皆保険制度のもと1週間以内に退院できました。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">4. do a biopsy to confirm（確定診断のために生検を行う）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>We'll do a biopsy to confirm, but I'm confident that we caught it early.<span class="jp-trans">確定するために生検を行いますが、早期に発見できたと確信しています。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Japanese physicians always explain the procedure carefully and obtain written informed consent before they do a biopsy to confirm a diagnosis.<span class="jp-trans">日本の医師は診断を確定するための生検を行う前に、必ず手順を丁寧に説明し、書面によるインフォームド・コンセントを得ます。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">5. catch it early（早期に発見する）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>I'm confident that we caught it early.<span class="jp-trans">早期に発見できたと確信しています。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Municipal cancer screening programs in Japan encourage residents to undergo regular tests so doctors can catch it early.<span class="jp-trans">日本の自治体によるがん検診プログラムは、医師が早期発見できるよう住民に定期的な受診を促しています。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">6. the prognosis is excellent（予後は極めて良好である）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>With surgery, radiation, and immunotherapy, the prognosis is excellent.<span class="jp-trans">手術、放射線治療、免疫療法を行えば、予後は極めて良好です。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>When stomach cancer is detected at Stage I during an endoscopic exam, the prognosis is excellent.<span class="jp-trans">内視鏡検査で胃がんがステージIの段階で発見された場合、予後は極めて良好です。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">7. finish the surgery（手術を終える）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Is everything okay? The nurse told us he didn't finish the surgery.<span class="jp-trans">大丈夫なのでしょうか？ 看護師さんから、先生が手術を最後まで終えなかったと聞きました。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>In Japanese hospitals, the lead surgeon usually meets the waiting family in a consultation room right after they finish the surgery.<span class="jp-trans">日本の病院では、執刀医は手術を終えた直後に面談室で待機している家族と面会するのが一般的です。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">8. throughout your abdomen（腹部全体に・腹腔内の至る所に）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Suzanne, you have very extensive cancer throughout your abdomen.<span class="jp-trans">スザンヌさん、お腹の全体にわたって非常に広範囲ながんがあります。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>If a patient reports severe pain throughout their abdomen, emergency triage prioritizes imaging scans to rule out peritonitis.<span class="jp-trans">患者が腹部全体の激しい痛みを訴えた場合、救急トリアージでは腹膜炎を除外するために画像検査を最優先します。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">9. appear to be malignant（悪性であるように見受けられる）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>It appears to be malignant, and it appears to have metastasized around every organ.<span class="jp-trans">悪性であるように見受けられ、さらにあらゆる臓器の周囲に転移しているようです。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Doctors avoid making definitive statements until pathology results return, often noting that a lesion appears to be malignant.<span class="jp-trans">医師は病理結果が出るまで断定的な発言を避け、病変が悪性であるように見受けられると表現することがよくあります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">10. metastasize around every organ（あらゆる臓器の周囲に転移する）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>It appears to have metastasized around every organ.<span class="jp-trans">あらゆる臓器の周囲に転移しているように見受けられます。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Once cancer cells metastasize around major organs, multidisciplinary teams discuss palliative care alongside systemic therapy.<span class="jp-trans">がん細胞が主要臓器の周囲に転移すると、多職種チームが全身療法と並行して緩和ケアについて話し合います。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">11. there's hope with surgery（手術によって希望がある）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>But there's hope with surgery.<span class="jp-trans">しかし、手術を行えば希望はあります。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Even in complex cases, patients often seek a second opinion at a university hospital in Tokyo to see if there's hope with surgery.<span class="jp-trans">複雑な症例であっても、患者は手術による希望があるかどうかを確かめるため、東京の大学病院でセカンドオピニオンを求めることがよくあります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">12. take out the organs（臓器を取り出す・摘出する）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Yes, I know. That's why we should take out the organs.<span class="jp-trans">ええ、分かっています。だからこそ、臓器を一度体外へ取り出すべきなのです。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>The surgical team debated whether to take out the organs temporarily to access the tumor hidden behind the liver.<span class="jp-trans">外科チームは、肝臓の裏に隠れた腫瘍へ到達するために臓器を一時的に取り出すべきかどうか議論しました。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">13. quite essential（極めて不可欠な・非常に重要な）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>You do know that several of those organs are quite essential.<span class="jp-trans">それらの臓器のいくつかは、生命維持に極めて不可欠だということは分かっていますよね。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Removing your shoes at the genkan entrance is quite essential when visiting a traditional Japanese home or clinic.<span class="jp-trans">日本の伝統的な家庭や診療所を訪れる際、玄関で靴を脱ぐことは極めて不可欠なマナーです。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">14. clean up the cancer（がんをきれいに取り除く・切除する）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>We'll put them back. We remove them, clean up the cancer, then put them back.<span class="jp-trans">元に戻しますよ。臓器を取り出して、がんをきれいに切除してから、体内に戻すのです。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Surgeons use high-precision robotic instruments to clean up the cancer while preserving surrounding healthy nerves.<span class="jp-trans">外科医は周囲の健康な神経を温存しながらがんをきれいに取り除くため、高精度の手術支援ロボットを使用します。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">15. without much success（あまり成功せずに・芳しい成果なく）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Ex-vivo surgery—it's been done for pancreatic cancer without much success.<span class="jp-trans">体外手術ですね。膵臓がんに対して行われてきましたが、あまり良い成果は出ていません。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Several rural municipalities tried attracting young doctors without much success until they introduced scholarship loan programs.<span class="jp-trans">いくつかの地方自治体は奨学金貸与制度を導入するまで、若手医師の誘致を試みましたが、あまり成果が上がりませんでした。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">16. the alternative is death（他の選択肢は死しかない・放置すれば死に至る）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Do you think it'll work better here? — Not really, but the alternative is death.<span class="jp-trans">今回のケースでより上手くいくと思いますか？ — そういうわけではありませんが、他の選択肢は死しかありません。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>When explaining high-risk emergency procedures, doctors must candidly state when the alternative is death.<span class="jp-trans">リスクの高い緊急処置を説明する際、医師は他の選択肢が死しかない場合には率直に伝えなければなりません。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">17. confirm that ...（〜であることを確認する・裏付ける）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>The biopsy confirmed that the kidney cancer is a renal cell carcinoma.<span class="jp-trans">生検の結果、腎臓がんは腎細胞がんであることが確定しました。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Pharmacists in Japan always check your medication notebook (Okusuri Techo) to confirm that there are no dangerous drug interactions.<span class="jp-trans">日本の薬剤師は危険な薬の飲み合わせがないか確認するため、必ずお薬手帳をチェックします。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">18. be treatable with ...（〜によって治療可能である）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>The good news is that it's treatable with surgery and immunotherapy and radiation.<span class="jp-trans">良い知らせは、手術と免疫療法、そして放射線治療で治療可能だということです。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Many lifestyle-related conditions identified during health checkups are easily treatable with dietary changes and regular walking.<span class="jp-trans">健康診断で見つかる生活習慣病の多くは、食事の改善と定期的なウォーキングで容易に治療可能です。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">19. What's going on?（一体どうなっているのですか？／何が起きているのですか？）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>How do they know? What's going on? Am I dying?<span class="jp-trans">どうして子どもたちが知っているの？ 一体どうなっているの？ 私は死ぬの？</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>When an earthquake early warning sounds on smartphones in Japan, foreign visitors often look around asking, "What's going on?"<span class="jp-trans">日本でスマートフォンの緊急地震速報が鳴ると、外国人旅行者は「一体何が起きているの？」と周囲を見回すことがよくあります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">20. talk to you outside（外でお話しする・席を外して話す）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Ruby, we'd like to talk to you outside.<span class="jp-trans">ルビー、少し病室の外でお話ししたいのですが。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Out of consideration for patient privacy, doctors often ask family members if they can talk to them outside in a private room.<span class="jp-trans">患者のプライバシーへの配慮から、医師は家族に個室など外で話せるか尋ねることがよくあります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">21. I'll be right back.（すぐ戻ります）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>I'll be right back.<span class="jp-trans">すぐ戻ってくるからね。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>In Japanese business etiquette, even when stepping away from a meeting for a moment, it is polite to say, "Excuse me, I'll be right back."<span class="jp-trans">日本のビジネスマナーでは、会議から少し席を外す際にも「失礼します、すぐ戻ります」と一言添えるのが礼儀です。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">22. without further ado（前置きはこれくらいにして・早速）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>So without further ado, let's jump into the topic.<span class="jp-trans">それでは前置きはこれくらいにして、早速本題に入りましょう。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>At academic conferences in Japan, moderators keep opening remarks brief so speakers can start their presentations without further ado.<span class="jp-trans">日本の学術会議では、演者が前置きなしにすぐ発表を始められるよう、座長は開会の挨拶を簡潔にまとめます。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">23. jump into the topic（本題に入る・話題に飛び込む）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>Let's jump into the topic.<span class="jp-trans">早速トピックに入っていきましょう。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Unlike casual Western meetings that jump into the topic immediately, traditional Japanese meetings often begin with seasonal greetings.<span class="jp-trans">すぐ本題に入る欧米のカジュアルな会議とは異なり、日本の伝統的な会議では時候の挨拶から始まることがよくあります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">24. go through immunotherapy（免疫療法を受ける・経験する）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>When I had cancer, the doctor suggested me to go through immunotherapy to get treated.<span class="jp-trans">私ががんを患ったとき、医師は治療のために免疫療法を受けるよう提案しました。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Japan's High-Cost Medical Expense Benefit system reduces the financial burden for patients who need to go through immunotherapy.<span class="jp-trans">日本の高額療養費制度は、免疫療法を受ける必要がある患者の経済的負担を軽減します。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">25. cause extensive damage（甚大な被害・広範囲な損傷を引き起こす）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>The blast caused extensive damage, crushing the ground floor windows.<span class="jp-trans">その爆発は1階の窓を粉砕し、甚大な被害をもたらしました。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Typhoons approaching Japan in autumn can cause extensive damage to coastal infrastructure and rice harvests.<span class="jp-trans">秋に日本へ接近する台風は、沿岸のインフラや稲作に甚大な被害をもたらすことがあります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">26. suffer from pains in one's abdomen（腹部の痛みに苦しむ）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>He was suffering from pains in his abdomen.<span class="jp-trans">彼は腹部の痛みに苦しんでいました。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>When patients visit an internal medicine clinic suffering from pains in their abdomen, doctors check both diet history and stress levels.<span class="jp-trans">患者が腹痛を訴えて内科クリニックを受診すると、医師は食事歴とストレスレベルの両方を確認します。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">27. out of control（制御不能な・手が付けられない）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>A malignant tumor or disease is out of control and likely to cause death.<span class="jp-trans">悪性の腫瘍や病気は制御不能な状態にあり、死に至る可能性が高いものです。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Without proper blood pressure management, hypertension can become out of control and increase the risk of stroke.<span class="jp-trans">適切な血圧管理を行わないと、高血圧は制御不能になり、脳卒中のリスクが高まります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">28. spread from one part of the body to another（体のある部位から別の部位へ広がる）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>"Metastasize" as a verb means to spread from one part of the body to another.<span class="jp-trans">動詞の metastasize は、体のある部分から別の部分へ広がる（転移する）ことを意味します。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Seasonal influenza can spread rapidly in crowded commuter trains unless people wear masks and practice hand hygiene.<span class="jp-trans">人々がマスクを着用し手指衛生を実践しなければ、季節性インフルエンザは満員電車の中で急速に広がる可能性があります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">29. a checkup revealed ...（健康診断で〜が明らかになった）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>A checkup revealed a small tumor on his lung, but it has not yet metastasized.<span class="jp-trans">健康診断で彼の肺に小さな腫瘍が見つかりましたが、まだ他の部位には転移していませんでした。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>Because Japanese companies provide annual Ningen Dock screenings, a checkup often reveals early-stage conditions before symptoms appear.<span class="jp-trans">日本の企業は毎年の人間ドック受診機会を提供しているため、症状が出る前に健診で早期の疾患が見つかることがよくあります。</span></div>
+    </div>
+
+    <div class="phrase-card">
+      <div class="phrase-header">30. ease your symptoms（症状を和らげる）</div>
+      <div class="phrase-row"><span class="badge badge-orig">オリジナル用例</span>No matter when you're diagnosed, you can do certain things to ease your symptoms and feel better during your treatment.<span class="jp-trans">いつ診断されたとしても、治療中の症状を和らげ、気分を良くするためにできることがあります。</span></div>
+      <div class="phrase-row"><span class="badge badge-gen">一般用例（日本事情・応用）</span>In Japan, Kampo (traditional herbal medicine) is often prescribed alongside Western medicine to ease symptoms such as fatigue and nausea.<span class="jp-trans">日本では、倦怠感や吐き気などの症状を和らげるために、西洋薬と併用して漢方薬が処方されることがよくあります。</span></div>
+    </div>
+
+    <!-- 2. 語彙集 -->
+    <h2 class="section-title">2. 語彙集（重要医療・一般語彙 20選）</h2>
+    <table class="vocab-table">
+      <thead>
+        <tr>
+          <th style="width: 24%;">英単語・熟語</th>
+          <th style="width: 12%;">品詞</th>
+          <th style="width: 64%;">日本語の意味・補足ニュアンス</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>kidney stone</strong></td>
+          <td>名詞</td>
+          <td>腎臓結石。激しい腰背部痛や血尿の原因となる結石。</td>
+        </tr>
+        <tr>
+          <td><strong>isolated</strong></td>
+          <td>形容詞</td>
+          <td>孤立した、限局した。医療では「周囲の臓器や組織に癒着・浸潤せず独立している」状態を指す。</td>
+        </tr>
+        <tr>
+          <td><strong>operable</strong></td>
+          <td>形容詞</td>
+          <td>手術可能な、切除可能な。対義語は inoperable（手術不能な）。</td>
+        </tr>
+        <tr>
+          <td><strong>biopsy</strong></td>
+          <td>名詞 / 動詞</td>
+          <td>生検（組織診）、生検を行う。確定診断のために病変組織の一部を採取して顕微鏡で調べること。</td>
+        </tr>
+        <tr>
+          <td><strong>radiation</strong></td>
+          <td>名詞</td>
+          <td>放射線（治療）。radiation therapy の略として日常臨床で頻用される。</td>
+        </tr>
+        <tr>
+          <td><strong>immunotherapy</strong></td>
+          <td>名詞</td>
+          <td>免疫療法。患者自身の免疫システムの働きを高めてがん細胞と戦わせる治療法。</td>
+        </tr>
+        <tr>
+          <td><strong>prognosis</strong></td>
+          <td>名詞</td>
+          <td>予後（病気の経過や治癒の見通し）。医学以外では「（経済・景気などの）予測、見通し」の意味でも使う。</td>
+        </tr>
+        <tr>
+          <td><strong>extensive</strong></td>
+          <td>形容詞</td>
+          <td>広範囲にわたる、大規模な。がんが広い領域に広がっている様子や、甚大な被害を表す。</td>
+        </tr>
+        <tr>
+          <td><strong>abdomen</strong></td>
+          <td>名詞</td>
+          <td>腹部。日常会話の belly や stomach（胃・お腹）よりも正確な医学・解剖学用語。</td>
+        </tr>
+        <tr>
+          <td><strong>malignant</strong></td>
+          <td>形容詞</td>
+          <td>悪性の（腫瘍・疾患が生命を脅かすほど進行性である）。対義語は benign（良性の）。</td>
+        </tr>
+        <tr>
+          <td><strong>metastasize</strong></td>
+          <td>動詞</td>
+          <td>転移する。がん細胞が原発巣から血流やリンパ流に乗って他の臓器へ移動・増殖すること（名詞は metastasis）。</td>
+        </tr>
+        <tr>
+          <td><strong>retrohepatic</strong></td>
+          <td>形容詞</td>
+          <td>肝後部の（肝臓の後ろに位置する）。retro-（後ろの）＋ hepatic（肝臓の）。</td>
+        </tr>
+        <tr>
+          <td><strong>retroperitoneal</strong></td>
+          <td>形容詞</td>
+          <td>後腹膜の（腹膜の後ろの領域にある）。腎臓・副腎・膵臓・大動脈などが位置する解剖学的領域。</td>
+        </tr>
+        <tr>
+          <td><strong>peritoneum</strong></td>
+          <td>名詞</td>
+          <td>腹膜。腹壁の内側を覆い、腹部臓器を包む薄い漿膜。</td>
+        </tr>
+        <tr>
+          <td><strong>pancreas</strong></td>
+          <td>名詞</td>
+          <td>膵臓（すいぞう）。インスリンなどのホルモンや消化酵素を分泌する臓器（形容詞は pancreatic）。</td>
+        </tr>
+        <tr>
+          <td><strong>intestinal tract</strong></td>
+          <td>名詞句</td>
+          <td>腸管、消化管。胃から肛門まで食物が消化・吸収されながら通過する管状の器官。</td>
+        </tr>
+        <tr>
+          <td><strong>ex-vivo surgery</strong></td>
+          <td>名詞句</td>
+          <td>体外手術（生体外手術）。臓器を一度体外へ取り出して病変を切除・修復し、再び体内に戻す高度な術式。</td>
+        </tr>
+        <tr>
+          <td><strong>excise</strong></td>
+          <td>動詞</td>
+          <td>切除する、切り取る。外科手術で腫瘍や病変組織を完全に切り離すこと（名詞は excision）。</td>
+        </tr>
+        <tr>
+          <td><strong>re-implant</strong></td>
+          <td>動詞</td>
+          <td>再移植する、元の場所に戻して植え込む。</td>
+        </tr>
+        <tr>
+          <td><strong>renal cell carcinoma</strong></td>
+          <td>名詞句</td>
+          <td>腎細胞がん。成人の腎臓がんの中で最も一般的な組織型（renal＝腎臓の、carcinoma＝がん腫）。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 3. スクリプト -->
+    <h2 class="section-title">3. 動画スクリプト（ドラマ会話 ＆ 講師解説）</h2>
+    <div class="script-box">
+      <div class="script-scene">[Scene 1: Hospital Room – Harvey's Diagnosis]</div>
+      <p class="script-line"><strong>Dr. Melendez:</strong> Harvey, you remember Doctors Park and Reznick? They did your scan, right? They were <strong>looking for kidney stones</strong>. Unfortunately, we found some cancer. It's on your left kidney.</p>
+      <p class="script-line"><strong>Harvey:</strong> Cancer? I have cancer?</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> <strong>The good news is</strong> it's <strong>isolated</strong> and in a very <strong>operable location</strong>.</p>
+      <p class="script-line"><strong>Harvey:</strong> Cancer... I have cancer. We have to tell the children.</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> We'll <strong>do a biopsy to confirm</strong>, but I'm confident that we <strong>caught it early</strong>.</p>
+      <p class="script-line"><strong>Harvey:</strong> This is terrible. I... I can't die. You need me.</p>
+      <p class="script-line"><strong>Harvey's Wife:</strong> I know.</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> With surgery, <strong>radiation</strong>, and <strong>immunotherapy</strong>, <strong>the prognosis is excellent</strong>.</p>
+
+      <div class="script-scene">[Scene 2: Operating Room Corridor – Suzanne's Case]</div>
+      <p class="script-line"><strong>Dr. Melendez:</strong> Shaun, come with me.</p>
+      <p class="script-line"><strong>Suzanne's Family:</strong> Is everything okay? The nurse told us he didn't <strong>finish the surgery</strong>.</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> Suzanne, you have very <strong>extensive</strong> cancer <strong>throughout your abdomen</strong>. It <strong>appears to be malignant</strong>, and it appears to have <strong>metastasized around every organ</strong>. But <strong>there's hope with surgery</strong>.</p>
+
+      <div class="script-scene">[Scene 3: Surgical Consultation – Ex-Vivo Procedure]</div>
+      <p class="script-line"><strong>Dr. Shaun Murphy:</strong> We can't see the <strong>retrohepatic</strong> part of the cancer because of the liver. We can't see the <strong>retroperitoneal</strong> part because of the right kidney.</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> Yes, I know. That's why we should <strong>take out the organs</strong>.</p>
+      <p class="script-line"><strong>Dr. Lim / Colleague:</strong> You want to remove her liver and right kidney?</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> Yes, and also her left kidney, and her <strong>pancreas</strong>, and the <strong>intestinal tract</strong>, and the stomach.</p>
+      <p class="script-line"><strong>Dr. Lim / Colleague:</strong> You do know that several of those organs are <strong>quite essential</strong>.</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> We'll put them back. We remove them, <strong>clean up the cancer</strong>, then put them back.</p>
+      <p class="script-line"><strong>Dr. Lim / Colleague:</strong> <strong>Ex-vivo surgery</strong>—it's been done for pancreatic cancer <strong>without much success</strong>.</p>
+      <p class="script-line"><strong>Dr. Shaun Murphy:</strong> No. Do you think it'll work better here?</p>
+      <p class="script-line"><strong>Dr. Melendez:</strong> Not really, but <strong>the alternative is death</strong>.</p>
+
+      <div class="script-scene">[Scene 4: Patient Room – Confirming Renal Cell Carcinoma]</div>
+      <p class="script-line"><strong>Doctor:</strong> The <strong>biopsy confirmed that</strong> the kidney cancer is a <strong>renal cell carcinoma</strong>.</p>
+      <p class="script-line"><strong>Patient (Mother):</strong> Cancer? I have cancer?</p>
+      <p class="script-line"><strong>Doctor:</strong> Yes.</p>
+      <p class="script-line"><strong>Patient (Mother):</strong> Why didn't you tell me?</p>
+      <p class="script-line"><strong>Doctor:</strong> We did. The good news is that it's <strong>treatable with</strong> surgery and <strong>immunotherapy</strong> and <strong>radiation</strong>.</p>
+      <p class="script-line"><strong>Patient (Mother):</strong> We have to tell the children.</p>
+      <p class="script-line"><strong>Husband:</strong> The children know.</p>
+      <p class="script-line"><strong>Patient (Mother):</strong> How do they know? <strong>What's going on?</strong> Am I dying?</p>
+      <p class="script-line"><strong>Doctor:</strong> The cancer is serious, but—Ruby, we'd like to <strong>talk to you outside</strong>.</p>
+      <p class="script-line"><strong>Husband:</strong> <strong>I'll be right back.</strong></p>
+
+      <div class="script-scene">[Scene 5: Coach Steve's Vocabulary Breakdown]</div>
+      <p class="script-line"><strong>Coach Steve:</strong> Hello everyone, I'm Steve, your English fluency coach, back again with another vocabulary lesson with a new show, <em>The Good Doctor</em>, where you will learn hospital and medical vocabulary. So <strong>without further ado</strong>, let's <strong>jump into the topic</strong>.</p>
+      <p class="script-line"><strong>Coach Steve:</strong> "<strong>Isolated</strong>" as an adjective means those places or things that are not near to other things. In the clip, "the good news is it's isolated and in a very <strong>operable location</strong>" means this cancer is in a separate location and not joined with organs and can be operated on easily.</p>
+      <p class="script-line"><strong>Coach Steve:</strong> "<strong>Biopsy</strong>" means the process of removing and examining a small amount of tissue from a sick person in order to discover more about their illness. "<strong>Immunotherapy</strong>" is a type of cancer treatment that helps your immune system fight cancer. When I had cancer, the doctor suggested me to <strong>go through immunotherapy</strong> to get treated for cancer.</p>
+      <p class="script-line"><strong>Coach Steve:</strong> "<strong>Prognosis</strong>" is a noun and it means a prediction of the outcome of a disease or disorder. This term can also be used in general conditions, for example, "I was reading a gloomy economic prognosis in the paper this morning."</p>
+      <p class="script-line"><strong>Coach Steve:</strong> "<strong>Extensive</strong>" means very great—for example, "The blast <strong>caused extensive damage</strong>." "<strong>Abdomen</strong>" means part of your body below your chest where your stomach and intestines are, commonly spoken as belly, as in "He was <strong>suffering from pains in his abdomen</strong>."</p>
+      <p class="script-line"><strong>Coach Steve:</strong> A "<strong>malignant</strong>" tumor or disease is <strong>out of control</strong> and likely to cause death. "<strong>Metastasize</strong>" as a verb means to <strong>spread from one part of the body to another</strong>. For example, "<strong>A checkup revealed</strong> a small tumor on his lung, but it has not yet metastasized."</p>
+      <p class="script-line"><strong>Coach Steve:</strong> "<strong>Retrohepatic</strong>" means behind the liver, and "<strong>retroperitoneal</strong>" means the area in the back of the abdomen behind the <strong>peritoneum</strong>. The <strong>pancreas</strong> produces insulin and substances that help digest food, while the <strong>intestinal tract</strong> is the tube through which food travels while being digested.</p>
+      <p class="script-line"><strong>Coach Steve:</strong> Finally, <strong>ex-vivo surgery</strong> involves the removal of as many as six abdominal organs from the body so that any cancerous tumors can be <strong>excised</strong>, and the organs are then <strong>re-implanted</strong> into the body. And <strong>renal cell carcinoma</strong> is the most common type of kidney cancer; no matter when you're diagnosed, you can do certain things to <strong>ease your symptoms</strong> during treatment.</p>
+    </div>
+
+    <!-- 4. 確認クイズ -->
+    <h2 class="section-title">4. 確認クイズ（語彙・表現定着 4択穴埋め問題 15問）</h2>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q1. The doctors originally ordered the abdominal scan because they were _______ kidney stones.</p>
+      <ul class="quiz-options">
+        <li>A) looking for</li>
+        <li>B) putting back</li>
+        <li>C) easing up</li>
+        <li>D) jumping into</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q2. Fortunately, the tumor has not attached to surrounding organs; it is completely _______ and easy to remove.</p>
+      <ul class="quiz-options">
+        <li>A) extensive</li>
+        <li>B) isolated</li>
+        <li>C) malignant</li>
+        <li>D) gloomy</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q3. Because the lesion is located in a very _______ area, the surgical team expects a smooth procedure.</p>
+      <ul class="quiz-options">
+        <li>A) essential</li>
+        <li>B) retrohepatic</li>
+        <li>C) operable</li>
+        <li>D) pancreatic</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q4. Before starting chemotherapy, the specialist will perform a _______ to examine a small tissue sample.</p>
+      <ul class="quiz-options">
+        <li>A) prognosis</li>
+        <li>B) biopsy</li>
+        <li>C) carcinoma</li>
+        <li>D) checkup</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q5. With early detection, surgery, and modern immunotherapy, the patient's _______ is excellent.</p>
+      <ul class="quiz-options">
+        <li>A) peritoneum</li>
+        <li>B) alternative</li>
+        <li>C) prognosis</li>
+        <li>D) abdomen</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q6. Unlike a harmless benign growth, a _______ tumor grows aggressively and can threaten a patient's life.</p>
+      <ul class="quiz-options">
+        <li>A) malignant</li>
+        <li>B) treatable</li>
+        <li>C) isolated</li>
+        <li>D) healthy</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q7. The scan showed that the cancer cells had already begun to _______ from the primary site to nearby organs.</p>
+      <ul class="quiz-options">
+        <li>A) re-implant</li>
+        <li>B) confirm</li>
+        <li>C) metastasize</li>
+        <li>D) excise</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q8. In medical terminology, the part of the body below the chest containing the stomach and intestines is called the _______.</p>
+      <ul class="quiz-options">
+        <li>A) pancreas</li>
+        <li>B) abdomen</li>
+        <li>C) kidney</li>
+        <li>D) donor</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q9. The surgical team could not clearly view the _______ portion of the tumor because it was hidden directly behind the liver.</p>
+      <ul class="quiz-options">
+        <li>A) retrohepatic</li>
+        <li>B) renal</li>
+        <li>C) extensive</li>
+        <li>D) intestinal</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q10. The _______ is a vital organ that produces insulin to regulate blood sugar levels as well as digestive enzymes.</p>
+      <ul class="quiz-options">
+        <li>A) peritoneum</li>
+        <li>B) pancreas</li>
+        <li>C) biopsy</li>
+        <li>D) carcinoma</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q11. During _______ surgery, organs are temporarily removed from the body so surgeons can remove hidden tumors before re-implanting them.</p>
+      <ul class="quiz-options">
+        <li>A) out-of-control</li>
+        <li>B) ex-vivo</li>
+        <li>C) second-opinion</li>
+        <li>D) in-office</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q12. Although the experimental procedure carries high risks, the surgeon noted that _______ is death.</p>
+      <ul class="quiz-options">
+        <li>A) the good news</li>
+        <li>B) the alternative</li>
+        <li>C) the tissue</li>
+        <li>D) the symptom</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q13. Pathology results confirmed that the most common form of adult kidney cancer found in the patient is _______.</p>
+      <ul class="quiz-options">
+        <li>A) renal cell carcinoma</li>
+        <li>B) intestinal tract</li>
+        <li>C) immunotherapy</li>
+        <li>D) kidney stone</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q14. Doctors can prescribe supportive medications to help _______ your symptoms and keep you comfortable during treatment.</p>
+      <ul class="quiz-options">
+        <li>A) crush</li>
+        <li>B) spread</li>
+        <li>C) ease</li>
+        <li>D) reveal</li>
+      </ul>
+    </div>
+
+    <div class="quiz-card">
+      <p class="quiz-question">Q15. Welcome back to our medical English lesson. So, without _______, let's jump right into today's topic.</p>
+      <ul class="quiz-options">
+        <li>A) further ado</li>
+        <li>B) much success</li>
+        <li>C) any organs</li>
+        <li>D) the children</li>
+      </ul>
+    </div>
+
+    <!-- 正解と解説 -->
+    <div class="answer-section">
+      <h3>正解と解説（Answers & Explanations）</h3>
+      <div class="answer-item"><strong>Q1. 正解: A) looking for</strong> — 「〜を探している・調べている」。医師が当初スキャンで腎臓結石の有無を調べていた場面の表現です。</div>
+      <div class="answer-item"><strong>Q2. 正解: B) isolated</strong> — 「孤立した、限局した」。周囲の臓器と癒着せず独立しているため摘出しやすい状態を表します。</div>
+      <div class="answer-item"><strong>Q3. 正解: C) operable</strong> — 「手術可能な」。an operable location で「手術しやすい部位」を意味します。</div>
+      <div class="answer-item"><strong>Q4. 正解: B) biopsy</strong> — 「生検（組織診）」。確定診断のために病変組織を採取して調べる検査です。</div>
+      <div class="answer-item"><strong>Q5. 正解: C) prognosis</strong> — 「予後（病気の経過や回復の見通し）」。medical English で頻出する重要名詞です。</div>
+      <div class="answer-item"><strong>Q6. 正解: A) malignant</strong> — 「悪性の」。良性（benign）と対比され、増殖・浸潤して生命を脅かす性質を指します。</div>
+      <div class="answer-item"><strong>Q7. 正解: C) metastasize</strong> — 「転移する」。がん細胞が原発部位から他の臓器へ広がることを表す動詞です。</div>
+      <div class="answer-item"><strong>Q8. 正解: B) abdomen</strong> — 「腹部」。胸部より下で胃や腸が収まっている部位を指す解剖学・医療用語です。</div>
+      <div class="answer-item"><strong>Q9. 正解: A) retrohepatic</strong> — 「肝後部の」。retro-（後ろの）＋ hepatic（肝臓の）から成り、肝臓の裏側を指します。</div>
+      <div class="answer-item"><strong>Q10. 正解: B) pancreas</strong> — 「膵臓」。血糖値を調整するインスリンや消化酵素を分泌する臓器です。</div>
+      <div class="answer-item"><strong>Q11. 正解: B) ex-vivo</strong> — 「体外の（生体外の）」。臓器を一時的に体外へ取り出して腫瘍を切除し、再移植する術式を指します。</div>
+      <div class="answer-item"><strong>Q12. 正解: B) the alternative</strong> — 「代わりの選択肢」。the alternative is death で「他の選択肢は死しかない（手術しなければ助からない）」という意味になります。</div>
+      <div class="answer-item"><strong>Q13. 正解: A) renal cell carcinoma</strong> — 「腎細胞がん」。成人の腎臓がんの中で最も代表的な組織型です。</div>
+      <div class="answer-item"><strong>Q14. 正解: C) ease</strong> — 「和らげる、軽減する」。ease symptoms で「症状を和らげる」という定番のコロケーションです。</div>
+      <div class="answer-item"><strong>Q15. 正解: A) further ado</strong> — without further ado で「前置きはこれくらいにして、早速」というプレゼンや動画導入の決まり文句です。</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
